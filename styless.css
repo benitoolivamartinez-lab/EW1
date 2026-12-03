@@ -1,0 +1,21 @@
+*{margin: 0;padding: 0;}
+header{width: 1200px;height: 110px;margin: 0 auto;margin-top: 10px;border: 2px solid black;}
+.logo{width: 1200px;height: 30px;margin-top: 10px;text-align: center;}
+
+
+ul{list-style: none;margin: 0 auto;margin-top: 40px ; text-align: center;}
+li{display: inline; padding: 20px; }
+
+main{width: 1200px;height: 400px; margin: 0 auto;border: 2px solid blue;background-color: bisque;}
+.box{width: 280px;height: 280px; background-color: pink;margin-left: 200px;margin-top: 50px;float: left;padding: 20px;overflow: scroll;color: blue;}
+
+.box:hover{background-color: red;}
+h2{text-align: center; margin-top: 140px;}
+section{width: 1200px;height: 400px;margin: 0 auto;border: 2px solid orangered;}
+.caja{width: 300px;height: 150px;border: 2px solid grey;float: left;margin-left: 75px;margin-top: 32px;}
+footer{width: 1200px;height: 60px;margin: 0 auto;margin-bottom: 10px;border: 2px solid black;}
+
+.textoscroll{width: 480px;height: 20px;margin: 10px auto;border: 2px solid pink;overflow: scroll;padding: 10px;}
+a:link{color: green;}
+a:visited{color:red;}
+a:active{color: yellow;}
